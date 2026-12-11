@@ -1,0 +1,8 @@
+{
+  "name": "Ludo Master",
+  "description": "Premium mobile board gaming suite featuring 4-Player Classic Ludo, 6-Player Hexagonal Ludo, Team Up, Tournaments, and Snakes & Ladders with intelligent AI bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
